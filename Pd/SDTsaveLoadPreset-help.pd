@@ -1,0 +1,6 @@
+#N canvas 713 0 718 860 12;
+#X obj 9 61 cnv 17 100 100 empty empty See\ also 20 12 0 10 #bbbbbb #000000 0;
+#X obj 12 93 SDTsavepreset;
+#X obj 268 16 sdtOSC;
+#X text 9 8 SDT saves objects in json format. open the sdtOSC help to learn more, f 34;
+#X coords 0 860 1 859 252 123 0;
