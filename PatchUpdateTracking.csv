@@ -1,0 +1,24 @@
+| file          | updated max patch| exported presets| updated pd patch| comment                                            | 
+| sdt.bouncing  |                  |                 |                 |                                                    | 
+| sdt.breaking  |                  |                 |                 |                                                    | 
+| sdt.bubble    | x                | x               | x               |                                                    | 
+| sdt.crumpung  |                  |                 |                 |                                                    | 
+| sdt.dcmotor   |                  |                 |                 |                                                    | 
+| sdt.demix     |                  |                 |                 |                                                    | 
+| sdt.envelope  |                  |                 |                 |                                                    | 
+| sdt.fluidflow | x                | x               | x               |                                                    | 
+| sdt.friction  |                  |                 |                 |                                                    | 
+| sdt.inertial  | x                | x               | DOING           | problem with velocity, which is not a SDT parameter| 
+| sdt.impact    |                  |                 |                 |                                                    | 
+| sdt.motor     | x                | x               | DOING           | perchè hanno questi upper limits strani?    Max cylinder size viene modificato da SDT appena si cambia il valore: risultato: l'utente non riesce a cambiarlo, o meglio se gli imposta un valore, poi questo non corrisponderà al valore effettivo. viene fatta un aconversione| 
+| sdt.myo       |                  |                 |                 |                                                    | 
+| sdt.pitch     |                  |                 |                 |                                                    | 
+| sdt.pitchshift|                  |                 |                 |                                                    | 
+| sdt.reverb    |                  |                 |                 |                                                    | 
+| sdt.rolling   |                  |                 |                 |                                                    | 
+| sdt.scraping  |                  |                 |                 |                                                    | 
+| sdt.OSC       | x                | --              | x               |                                                    | 
+| sdt.windcavity|                  |                 |                 |                                                    | 
+| sdt.windflow  |                  |                 |                 |                                                    | 
+| sdt.windkarman|                  |                 |                 |                                                    | 
+| sdt.zerox     |                  |                 |                 |                                                    | 
