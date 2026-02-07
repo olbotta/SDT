@@ -1,0 +1,9 @@
+{
+  "bubble": {
+    "bubble_1": {
+      "radius": 0.002,
+      "riseFactor": 0.06,
+      "depth": 1.0
+    }
+  }
+}
