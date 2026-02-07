@@ -1,0 +1,20 @@
+{
+  "freqs": [
+    0.0
+  ],
+  "decays": [
+    0.0
+  ],
+  "weights": [
+    0.3
+  ],
+  "gains": [
+    [
+      1.0
+    ]
+  ],
+  "nModes": 1,
+  "nPickups": 1,
+  "activeModes": 1,
+  "fragmentSize": 1.0
+}
