@@ -1,0 +1,24 @@
+{
+  "motor": {
+    "motor_1": {
+      "maxDelay": 44100,
+      "cycle": 0.0,
+      "nCylinders": 6,
+      "cylinderSize": 12.9595,
+      "compressionRatio": 8.0,
+      "sparkTime": 0.15,
+      "asymmetry": 0.7,
+      "backfire": 0.0,
+      "intakeSize": 1.99181,
+      "extractorSize": 0.998504,
+      "exhaustSize": 2.9987,
+      "expansion": 0.5,
+      "mufflerSize": 0.491839,
+      "mufflerFeedback": 0.6,
+      "outletSize": 1.99558,
+      "throttle": 0.6,
+      "damp": 20.0,
+      "dc": 20.0
+    }
+  }
+}
