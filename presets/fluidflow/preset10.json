@@ -1,0 +1,16 @@
+{
+  "fluidflow": {
+    "fluidflow_1": {
+      "nBubbles": 128,
+      "avgRate": 789.0,
+      "minRadius": 0.0008,
+      "maxRadius": 0.012,
+      "expRadius": 8.5,
+      "minDepth": 0.1,
+      "maxDepth": 0.54,
+      "expDepth": 9.2,
+      "riseFactor": 0.14,
+      "riseCutoff": 0.005
+    }
+  }
+}
