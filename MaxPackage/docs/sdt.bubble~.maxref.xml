@@ -34,12 +34,12 @@
 	</outletlist>
 	-->
 
-	<!--ARGUMENTS
+	<!--ARGUMENTS-->
 	<objarglist>
-		<objarg name="" optional="" type="">
-			<digest></digest>
+		<objarg name="Unique_ID" optional="1" type="symbol">
+			<digest>Unique name for the object.</digest>
 		</objarg>
-	</objarglist>-->
+	</objarglist>
 
 	<!--MESSAGES-->
 	<methodlist>

@@ -14,8 +14,12 @@ typedef struct _bubble {
 
 static t_class *bubble_class = NULL;
 
+void bubble_free(t_bubble *x) {
+  dsp_free((t_pxobject *)x);
+  SDT_MAX_FREE(Bubble, bubble)
+}
+
 void *bubble_new(t_symbol *s, short argc, t_atom *argv) {
-  SDT_setupMaxLoggers();
   SDT_setupMaxLoggers();
   t_bubble *x = (t_bubble *)object_alloc(bubble_class);
 
@@ -23,15 +27,20 @@ void *bubble_new(t_symbol *s, short argc, t_atom *argv) {
     dsp_setup((t_pxobject *)x, 0);
     outlet_new(x, "signal");
     x->bubble = SDTBubble_new();
-    x->key = 0;
+
+    if (argc > 0 && atom_gettype(argv) == A_SYM && atom_getsym(argv)->s_name[0] != '@') {
+      t_symbol *key = atom_getsym(argv);
+      if (SDT_registerBubble(x->bubble, key->s_name)) {
+        error("sdt.bubble~: Error registering the bubble. Probably a duplicate id?");
+        bubble_free(x);
+        return NULL;
+      }
+      x->key = key;
+    }
+
     attr_args_process(x, argc, argv);
   }
   return (x);
-}
-
-void bubble_free(t_bubble *x) {
-  dsp_free((t_pxobject *)x);
-  SDT_MAX_FREE(Bubble, bubble)
 }
 
 void bubble_assist(t_bubble *x, void *b, long m, long a, char *s) {
@@ -44,7 +53,7 @@ void bubble_assist(t_bubble *x, void *b, long m, long a, char *s) {
   }
 }
 
-SDT_MAX_KEY(bubble, Bubble, bubble, "bubble~", "bubble")
+SDT_MAX_GETTER_MEMBER(bubble, key, key, sym)
 
 SDT_MAX_ACCESSORS(bubble, Bubble, bubble, RiseFactor, float, , )
 // SDT_MAX_ACCESSORS(bubble, Bubble, bubble, Depth, float, , ) // Unused
@@ -96,7 +105,9 @@ void C74_EXPORT ext_main(void *r) {
   class_addmethod(c, (method)bubble_assist, "assist", A_CANT, 0);
   class_addmethod(c, (method)SDT_fileusage, "fileusage", A_CANT, 0L);
 
-  SDT_CLASS_KEY(bubble, "1")
+  SDT_MAX_RO_ATTRIBUTE(c, bubble, _key, key, symbol, 0);
+  CLASS_ATTR_ORDER(c, "key", 0, "1");
+
 
   SDT_MAX_ATTRIBUTE(c, bubble, Radius, radius, float64, 0);
   SDT_MAX_ATTRIBUTE(c, bubble, RiseFactor, riseFactor, float64, 0);

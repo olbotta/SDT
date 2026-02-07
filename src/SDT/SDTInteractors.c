@@ -303,7 +303,7 @@ int SDT_unregisterInteractor(const char *key0, const char *key1) {
   _SDT_POP_INTERACTOR_HASHMAP(1)
   return 0;
 }
-
+// TODO: definately overcomplicating code here, trying to win obfuscated c championship?
 #define _SDT_ORDINAL_0 First
 #define _SDT_ORDINAL_1 Second
 #define _SDT_ORDINAL(I) _SDT_ORDINAL_##I

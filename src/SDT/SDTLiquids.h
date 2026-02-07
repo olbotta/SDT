@@ -38,7 +38,7 @@ extern SDTBubble *SDTBubble_new();
 @param[in] x Pointer to the instance to destroy */
 extern void SDTBubble_free(SDTBubble *x);
 
-/** @brief Deep-copies a bouncing process.
+/** @brief Deep-copies a bouncing process.FIXME: bouncing?? also down
 @param[in] dest Pointer to the instance to modify
 @param[in] src Pointer to the instance to copy
 @param[in] unsafe If false, do not perform any memory-related changes

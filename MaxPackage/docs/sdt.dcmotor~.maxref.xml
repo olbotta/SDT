@@ -44,6 +44,9 @@
 
 	<!--ARGUMENTS-->
 	<objarglist>
+		<objarg name="Unique_ID" optional="1" type="symbol, required">
+			<digest>Unique name for the dcmotor.</digest>
+		</objarg>
 		<objarg name="Buffer-size" optional="1" type="int">
 			<digest>Buffer size of the internal comb filter, in samples.</digest>
 			<description>Buffer size of the internal comb filter, in samples. Defaults to 44100, which allows for a maximum chassis length of ca. 343 m at 44.1 kHz sampling rate.</description>

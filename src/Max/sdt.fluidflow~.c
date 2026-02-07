@@ -16,29 +16,47 @@ typedef struct _fluidflow {
 
 static t_class *fluidflow_class = NULL;
 
+void fluidflow_free(t_fluidflow *x) {
+  dsp_free((t_pxobject *)x);
+  SDT_MAX_FREE(FluidFlow, flow)
+}
+
 void *fluidflow_new(t_symbol *s, long argc, t_atom *argv) {
   SDT_setupMaxLoggers();
   t_fluidflow *x = (t_fluidflow *)object_alloc(fluidflow_class);
-  long voices;
+  long voices = 128;
+  t_symbol *key = NULL;
 
   if (x) {
     dsp_setup((t_pxobject *)x, 0);
     outlet_new(x, "signal");
-    if (argc > 0 && atom_gettype(&argv[0]) == A_LONG) {
-      voices = atom_getlong(&argv[0]);
-    } else {
-      voices = 128;
+
+    int argsOffset = 0;
+    if (argc > 0 && atom_gettype(&argv[0]) == A_SYM &&
+        atom_getsym(&argv[0])->s_name[0] != '@') {
+      key = atom_getsym(&argv[0]);
+      argsOffset = 1;
     }
+
+    if (argc > argsOffset && atom_gettype(&argv[argsOffset]) == A_LONG) {
+      voices = atom_getlong(&argv[argsOffset]);
+    }
+
     x->flow = SDTFluidFlow_new(voices);
-    x->key = 0;
+    x->key = NULL;
+
+    if (key) {
+      if (SDT_registerFluidFlow(x->flow, key->s_name)) {
+        error("sdt.fluidflow~: Error registering the fluid flow. Probably a duplicate id?");
+        fluidflow_free(x);
+        return NULL;
+      }
+      x->key = key;
+    }
+
     attr_args_process(x, argc, argv);
   }
   return (x);
-}
-
-void fluidflow_free(t_fluidflow *x) {
-  dsp_free((t_pxobject *)x);
-  SDT_MAX_FREE(FluidFlow, flow)
 }
 
 void fluidflow_assist(t_fluidflow *x, void *b, long m, long a, char *s) {
@@ -49,7 +67,7 @@ void fluidflow_assist(t_fluidflow *x, void *b, long m, long a, char *s) {
   }
 }
 
-SDT_MAX_KEY(fluidflow, FluidFlow, flow, "fluidflow~", "fluid flow")
+SDT_MAX_GETTER_MEMBER(fluidflow, key, key, sym)
 
 SDT_MAX_GETTER(fluidflow, FluidFlow, flow, NBubbles, long, )
 
@@ -103,7 +121,8 @@ void C74_EXPORT ext_main(void *r) {
   class_addmethod(c, (method)fluidflow_assist, "assist", A_CANT, 0);
   class_addmethod(c, (method)SDT_fileusage, "fileusage", A_CANT, 0L);
 
-  SDT_CLASS_KEY(fluidflow, "1")
+  SDT_MAX_RO_ATTRIBUTE(c, fluidflow, _key, key, symbol, 0);
+  CLASS_ATTR_ORDER(c, "key", 0, "1");
 
   SDT_MAX_RO_ATTRIBUTE(c, fluidflow, NBubbles, nBubbles, long, 0);
 

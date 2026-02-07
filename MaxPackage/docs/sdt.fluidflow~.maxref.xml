@@ -42,6 +42,9 @@
 
 	<!--ARGUMENTS-->
 	<objarglist>
+		<objarg name="Unique_ID" optional="1" type="symbol">
+			<digest>Unique name for the object.</digest>
+		</objarg>
 		<objarg name="polyphony" optional="1" type="int">
 			<digest>Object polyphony. Default number of voices is 128.</digest>
 		</objarg>
