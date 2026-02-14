@@ -9,8 +9,32 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 134.0, 134.0, 661.0, 803.0 ],
+        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
         "boxes": [
+            {
+                "box": {
+                    "fontface": 1,
+                    "fontsize": 14.0,
+                    "id": "obj-5",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 180.2138984799385, 30.0, 69.51871454715729, 23.0 ],
+                    "text": "Loading"
+                }
+            },
+            {
+                "box": {
+                    "fontface": 1,
+                    "fontsize": 14.0,
+                    "id": "obj-4",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 13.368983566761017, 30.0, 69.51871454715729, 23.0 ],
+                    "text": "Saving"
+                }
+            },
             {
                 "box": {
                     "id": "obj-10",
@@ -18,20 +42,20 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 377.0, 52.0, 41.0, 22.0 ],
+                    "patching_rect": [ 393.58287620544434, 43.315506756305695, 41.0, 22.0 ],
                     "text": "set $1"
                 }
             },
             {
                 "box": {
-                    "comment": "File to load",
+                    "comment": "Preset file to load",
                     "id": "obj-3",
                     "index": 0,
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 463.0, 40.6631001830101, 30.0, 30.0 ]
+                    "patching_rect": [ 349.7326101064682, 9.090908825397491, 30.0, 30.0 ]
                 }
             },
             {
@@ -43,7 +67,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 377.0, 18.0, 30.0, 30.0 ]
+                    "patching_rect": [ 393.58287620544434, 9.090908825397491, 30.0, 30.0 ]
                 }
             },
             {
@@ -54,7 +78,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 133.68983566761017, 75.40106731653214, 24.0, 24.0 ]
+                    "patching_rect": [ 13.368983566761017, 111.28342008590698, 24.0, 24.0 ]
                 }
             },
             {
@@ -65,7 +89,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 4.117647230625153, 2.9411765933036804, 174.0, 23.0 ],
+                    "patching_rect": [ 4.117647230625153, 3.0, 174.0, 23.0 ],
                     "text": "Presets"
                 }
             },
@@ -75,18 +99,19 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 133.68983566761017, 109.62566524744034, 87.0, 22.0 ],
+                    "patching_rect": [ 13.368983566761017, 165.7753962278366, 87.0, 22.0 ],
                     "text": "sdt.savepreset"
                 }
             },
             {
                 "box": {
                     "id": "obj-9",
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 162.56684017181396, 79.14438271522522, 171.0, 20.0 ],
-                    "text": "<- save SDT objects as preset"
+                    "patching_rect": [ 37.96791332960129, 111.28342008590698, 128.34224224090576, 34.0 ],
+                    "text": "<- save SDT object(s) parameters to file"
                 }
             },
             {
@@ -95,8 +120,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 133.68983566761017, 27.94117659330368, 150.0, 20.0 ],
-                    "text": "IDs of the objects to save"
+                    "patching_rect": [ 13.368983566761017, 58.877004504203796, 152.94117200374603, 20.0 ],
+                    "text": "IDs of the object(s) to save"
                 }
             },
             {
@@ -106,18 +131,19 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 133.68983566761017, 48.6631001830101, 29.5, 22.0 ],
+                    "patching_rect": [ 13.368983566761017, 80.26737821102142, 29.5, 22.0 ],
                     "text": "#1"
                 }
             },
             {
                 "box": {
                     "id": "obj-46",
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 28.0, 34.11764848232269, 96.0, 20.0 ],
-                    "text": "<- load a preset"
+                    "patching_rect": [ 205.88234692811966, 57.272726476192474, 96.0, 34.0 ],
+                    "text": "<- load preset from file"
                 }
             },
             {
@@ -127,7 +153,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 4.117647230625153, 85.88235652446747, 95.0, 22.0 ],
+                    "patching_rect": [ 180.2138984799385, 229.9465173482895, 95.0, 22.0 ],
                     "text": "/project/load $1"
                 }
             },
@@ -137,7 +163,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 4.117647230625153, 112.94118118286133, 54.0, 22.0 ],
+                    "patching_rect": [ 180.2138984799385, 255.0802064538002, 54.0, 22.0 ],
                     "text": "sdt.OSC"
                 }
             },
@@ -149,7 +175,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 4.117647230625153, 32.352942526340485, 24.0, 24.0 ]
+                    "patching_rect": [ 180.2138984799385, 57.272726476192474, 24.0, 24.0 ]
                 }
             },
             {
@@ -159,8 +185,36 @@
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
-                    "patching_rect": [ 4.117647230625153, 61.17647314071655, 96.0, 22.0 ],
+                    "patching_rect": [ 180.2138984799385, 204.81282824277878, 96.0, 22.0 ],
                     "text": "opendialog .json"
+                }
+            },
+            {
+                "box": {
+                    "angle": 128.81138403675845,
+                    "bgcolor": [ 0.7294117647058823, 0.8274509803921568, 0.7411764705882353, 1.0 ],
+                    "id": "obj-6",
+                    "maxclass": "panel",
+                    "mode": 0,
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 4.278074741363525, 26.791443943977356, 170.32619160413742, 126.203204870224 ],
+                    "proportion": 0.5,
+                    "rounded": 0
+                }
+            },
+            {
+                "box": {
+                    "angle": 128.81138403675845,
+                    "bgcolor": [ 0.7294117647058823, 0.8274509803921568, 0.7411764705882353, 1.0 ],
+                    "id": "obj-11",
+                    "maxclass": "panel",
+                    "mode": 0,
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 178.60962045192719, 26.791443943977356, 126.73796421289444, 75.25668460130692 ],
+                    "proportion": 0.5,
+                    "rounded": 0
                 }
             },
             {
@@ -172,7 +226,7 @@
                     "mode": 0,
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1.0, 1.0, 334.0, 137.0 ],
+                    "patching_rect": [ 0.0, -0.5347593426704407, 327.2727177143097, 156.68448740243912 ],
                     "proportion": 0.5,
                     "rounded": 0
                 }

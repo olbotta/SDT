@@ -1,4 +1,7 @@
 {
+  "resonator": {
+    "inertial-object_1": {
+{
   "freqs": [
     0.0
   ],
@@ -17,4 +20,6 @@
   "nPickups": 1,
   "activeModes": 1,
   "fragmentSize": 1.0
+}
+}
 }

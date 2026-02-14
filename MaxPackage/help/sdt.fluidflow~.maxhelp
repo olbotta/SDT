@@ -9,11 +9,88 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 134.0, 134.0, 1123.0, 803.0 ],
+        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "fontface": 1,
+                    "id": "obj-8",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 670.0, 279.4876317381859, 192.0, 22.0 ],
+                    "style": "SDT-comments",
+                    "text": "Choose a preset"
+                }
+            },
+            {
+                "box": {
+                    "annotation": "",
+                    "autopopulate": 1,
+                    "bgcolor": [ 0.7568627450980392, 0.8901960784313725, 0.7725490196078432, 1.0 ],
+                    "fontface": 0,
+                    "fontname": "Lato",
+                    "fontsize": 12.0,
+                    "id": "obj-17",
+                    "items": [ "preset1", "city", "car.json", ",", "preset2", "sport", "car.json", ",", "preset3", "formula", "one.json", ",", "preset4", "motorbike.json", ",", "preset5", "motorbike", "2.json", ",", "preset6", "vespa", "50.json", ",", "preset7", "vespa", 50, "2.json", ",", "preset8", "truck.json" ],
+                    "maxclass": "chooser",
+                    "numinlets": 1,
+                    "numoutlets": 6,
+                    "outlettype": [ "", "", "", "", "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 670.0, 303.4876317381859, 279.0, 199.35803997516632 ],
+                    "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/motor/",
+                    "showdotfiles": 1,
+                    "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
+                }
+            },
+            {
+                "box": {
+                    "args": [ "fluidflow_1" ],
+                    "bgmode": 0,
+                    "border": 0,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-21",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "sdt.saveLoadPreset.maxpat",
+                    "numinlets": 2,
+                    "numoutlets": 0,
+                    "offset": [ 0.0, 0.0 ],
+                    "patching_rect": [ 722.0, 515.0, 313.0, 156.0 ],
+                    "viewvisibility": 1
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-22",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "bang" ],
+                    "patching_rect": [ 670.0, 216.66665840148926, 56.0, 23.0 ],
+                    "text": "loadbang"
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-36",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 670.0, 246.66665840148926, 151.0, 23.0 ],
+                    "text": "prefix ./../presets/fluidflow"
+                }
+            },
             {
                 "box": {
                     "id": "obj-19",
@@ -21,7 +98,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 449.9999828338623, 731.2499721050262, 233.0, 50.0 ],
+                    "patching_rect": [ 468.0, 800.0, 233.0, 50.0 ],
                     "text": "WARNING: due to technical limitations, the n. of voices of the fluidflow does not get changed when loading a preset"
                 }
             },
@@ -175,26 +252,6 @@
                     "outlettype": [ "" ],
                     "parameter_enable": 0,
                     "patching_rect": [ 20.833332538604736, 216.66665840148926, 150.0, 23.0 ]
-                }
-            },
-            {
-                "box": {
-                    "args": [ "fluidflow_1" ],
-                    "bgmode": 0,
-                    "border": 0,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-9",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "sdt.saveLoadPreset.maxpat",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 449.9999828338623, 585.4166443347931, 326.0, 141.0 ],
-                    "viewvisibility": 1
                 }
             },
             {
@@ -699,8 +756,21 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-21", 0 ],
+                    "source": [ "obj-17", 1 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-5", 0 ],
                     "source": [ "obj-18", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-36", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-22", 0 ]
                 }
             },
             {
@@ -713,6 +783,13 @@
                 "patchline": {
                     "destination": [ "obj-5", 0 ],
                     "source": [ "obj-33", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-17", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-36", 0 ]
                 }
             },
             {

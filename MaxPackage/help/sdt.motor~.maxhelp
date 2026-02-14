@@ -9,11 +9,23 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 76.0, 1373.0, 803.0 ],
+        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "fontface": 1,
+                    "id": "obj-3",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 392.0, 124.0, 192.0, 22.0 ],
+                    "style": "SDT-comments",
+                    "text": "Choose a preset"
+                }
+            },
             {
                 "box": {
                     "addpoints_with_curve": [ 0.0, 0.0, 0, 0.0, 127.65957446808511, 0.0, 0, 0.0, 276.59574468085106, 0.826666666666667, 0, -0.2, 420.21276595744683, 0.346666666666667, 0, -0.0, 515.9574468085107, 0.906666666666667, 0, 0.1, 1000.0, 0.0, 0, -0.1 ],
@@ -717,7 +729,7 @@
                     "numoutlets": 6,
                     "outlettype": [ "", "", "", "", "", "" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 389.9999907016754, 143.33332991600037, 279.0, 199.35803997516632 ],
+                    "patching_rect": [ 392.0, 147.0, 279.0, 199.35803997516632 ],
                     "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/motor/",
                     "showdotfiles": 1,
                     "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
@@ -869,7 +881,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 125.65789353847504, 136.84210395812988, 66.0, 66.0 ]
+                    "patching_rect": [ 126.666663646698, 147.5, 66.0, 66.0 ]
                 }
             },
             {
@@ -880,7 +892,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "bang", "" ],
-                    "patching_rect": [ 135.52631449699402, 166.44736683368683, 47.0, 23.0 ],
+                    "patching_rect": [ 45.0, 169.0, 47.0, 23.0 ],
                     "text": "sel 115"
                 }
             },
@@ -892,7 +904,7 @@
                     "numinlets": 0,
                     "numoutlets": 4,
                     "outlettype": [ "int", "int", "int", "int" ],
-                    "patching_rect": [ 135.52631449699402, 136.84210395812988, 50.5, 23.0 ],
+                    "patching_rect": [ 45.0, 140.0, 50.5, 23.0 ],
                     "text": "key"
                 }
             },
@@ -1176,18 +1188,6 @@
             },
             {
                 "box": {
-                    "hidden": 1,
-                    "id": "obj-42",
-                    "maxclass": "message",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 390.7562792301178, 352.9411554336548, 53.0, 23.0 ],
-                    "text": "motor_1"
-                }
-            },
-            {
-                "box": {
                     "args": [ "motor_1" ],
                     "bgmode": 0,
                     "border": 0,
@@ -1202,7 +1202,7 @@
                     "numinlets": 2,
                     "numoutlets": 0,
                     "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 390.7562792301178, 386.5545988082886, 326.0, 141.0 ],
+                    "patching_rect": [ 444.0, 354.0, 313.0, 156.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -1930,23 +1930,25 @@
             },
             {
                 "box": {
+                    "hidden": 1,
                     "id": "obj-37",
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
-                    "patching_rect": [ 396.66665720939636, 149.9999964237213, 56.0, 23.0 ],
+                    "patching_rect": [ 655.0, 81.0, 56.0, 23.0 ],
                     "text": "loadbang"
                 }
             },
             {
                 "box": {
+                    "hidden": 1,
                     "id": "obj-36",
                     "maxclass": "message",
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 396.66665720939636, 179.99999570846558, 136.0, 23.0 ],
+                    "patching_rect": [ 655.0, 111.0, 136.0, 23.0 ],
                     "text": "prefix ./../presets/motor"
                 }
             },
@@ -2020,6 +2022,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-16", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-122", 0 ]
                 }
             },
@@ -2099,7 +2102,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-4", 1 ],
+                    "destination": [ "obj-4", 0 ],
                     "source": [ "obj-33", 1 ]
                 }
             },
@@ -2112,19 +2115,15 @@
             {
                 "patchline": {
                     "destination": [ "obj-33", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-36", 0 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-36", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-37", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-4", 0 ],
-                    "source": [ "obj-42", 0 ]
                 }
             },
             {
@@ -2217,6 +2216,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-122", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-8", 0 ]
                 }
             },
@@ -2250,7 +2250,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-5", 1 ],
-                    "midpoints": [ 226.1666615009308, 535.9942595362663, 722.2284497022629, 535.9942595362663 ],
+                    "midpoints": [ 226.1666615009308, 558.9942595362663, 722.2284497022629, 558.9942595362663 ],
                     "source": [ "obj-92", 0 ]
                 }
             },
@@ -2306,14 +2306,6 @@
         ],
         "parameters": {
             "obj-15": [ "live.gain~[1]", "live.gain~", 0 ],
-            "parameterbanks": {
-                "0": {
-                    "index": 0,
-                    "name": "",
-                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
-                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
-                }
-            },
             "inherited_shortname": 1
         },
         "autosave": 0,

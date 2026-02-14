@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 100.0, 100.0, 1407.0, 837.0 ],
+        "rect": [ -32.0, 117.0, 1407.0, 837.0 ],
         "toolbars_unpinned_last_save": 3,
         "boxes": [
             {
@@ -121,7 +121,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 15.38461685180664, 1360.000129699707, 87.0, 22.0 ],
+                    "patching_rect": [ 17.0, 1365.0, 87.0, 22.0 ],
                     "text": "sdt.savepreset"
                 }
             },
@@ -138,10 +138,10 @@
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
                     "name": "sdt.saveLoadPreset.maxpat",
-                    "numinlets": 0,
+                    "numinlets": 2,
                     "numoutlets": 0,
                     "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 12.307693481445312, 1207.6924228668213, 332.1100640296936, 137.6146674156189 ],
+                    "patching_rect": [ 12.0, 1208.0, 326.92308807373047, 150.00012969970703 ],
                     "viewvisibility": 1
                 }
             },
@@ -152,7 +152,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 9.230770111083984, 1180.0001125335693, 321.0, 20.0 ],
+                    "patching_rect": [ 9.0, 1181.0, 321.0, 20.0 ],
                     "text": "See also"
                 }
             },
@@ -165,7 +165,7 @@
                     "mode": 0,
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 6.153846740722656, 1173.8462657928467, 354.0, 216.0 ],
+                    "patching_rect": [ 6.0, 1174.0, 354.0, 216.0 ],
                     "proportion": 0.5
                 }
             },

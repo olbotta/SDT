@@ -9,11 +9,88 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 134.0, 134.0, 1373.0, 803.0 ],
+        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "fontface": 1,
+                    "id": "obj-3",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 860.0, 181.0, 192.0, 22.0 ],
+                    "style": "SDT-comments",
+                    "text": "Choose a preset"
+                }
+            },
+            {
+                "box": {
+                    "annotation": "",
+                    "autopopulate": 1,
+                    "bgcolor": [ 0.7568627450980392, 0.8901960784313725, 0.7725490196078432, 1.0 ],
+                    "fontface": 0,
+                    "fontname": "Lato",
+                    "fontsize": 12.0,
+                    "id": "obj-4",
+                    "items": [ "preset1.json", ",", "preset1aa.json", ",", "preset2", "lighter.json", ",", "preset3", "heavier.json", ",", "preset7", "impossibly", "heavy.json" ],
+                    "maxclass": "chooser",
+                    "numinlets": 1,
+                    "numoutlets": 6,
+                    "outlettype": [ "", "", "", "", "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 860.0, 205.0, 251.0, 151.0 ],
+                    "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/inertial/",
+                    "showdotfiles": 1,
+                    "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
+                }
+            },
+            {
+                "box": {
+                    "args": [ "inertial-object_1" ],
+                    "bgmode": 0,
+                    "border": 0,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-12",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "sdt.saveLoadPreset.maxpat",
+                    "numinlets": 2,
+                    "numoutlets": 0,
+                    "offset": [ 0.0, 0.0 ],
+                    "patching_rect": [ 906.4, 364.0, 313.0, 156.0 ],
+                    "viewvisibility": 1
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-22",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "bang" ],
+                    "patching_rect": [ 860.0, 119.0, 56.0, 23.0 ],
+                    "text": "loadbang"
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-19",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 860.0, 149.0, 141.0, 23.0 ],
+                    "text": "prefix ./../presets/inertial"
+                }
+            },
             {
                 "box": {
                     "fontface": 1,
@@ -53,7 +130,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 40.0, 126.0, 66.0, 66.0 ]
+                    "patching_rect": [ 40.0, 142.0, 66.0, 66.0 ]
                 }
             },
             {
@@ -64,7 +141,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "bang", "" ],
-                    "patching_rect": [ 48.0, 161.0, 47.0, 23.0 ],
+                    "patching_rect": [ 40.0, 113.0, 47.0, 23.0 ],
                     "text": "sel 115"
                 }
             },
@@ -76,7 +153,7 @@
                     "numinlets": 0,
                     "numoutlets": 4,
                     "outlettype": [ "int", "int", "int", "int" ],
-                    "patching_rect": [ 48.0, 130.0, 50.5, 23.0 ],
+                    "patching_rect": [ 40.0, 82.0, 50.5, 23.0 ],
                     "text": "key"
                 }
             },
@@ -132,29 +209,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 391.0, 609.0, 202.0, 69.0 ],
+                    "patching_rect": [ 1126.0, 273.0, 202.0, 69.0 ],
                     "style": "SDT-comments",
                     "text": "sdt.inertial changes its behaviour not only based on its parameters, but also based on the velocity of the strike"
-                }
-            },
-            {
-                "box": {
-                    "args": [ "inertial-object_a" ],
-                    "bgmode": 0,
-                    "border": 0,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-21",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "sdt.saveLoadPreset.maxpat",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 41.0, 585.0, 334.0, 139.0 ],
-                    "viewvisibility": 1
                 }
             },
             {
@@ -410,9 +467,23 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "parameter_enable": 0,
+                    "parameter_enable": 1,
                     "patching_rect": [ 468.0, 392.0, 27.0, 53.25 ],
-                    "size": 1000.0
+                    "saved_attribute_attributes": {
+                        "valueof": {
+                            "parameter_initial": [ 500 ],
+                            "parameter_initial_enable": 1,
+                            "parameter_linknames": 1,
+                            "parameter_longname": "extra_gain",
+                            "parameter_mmax": 1000.0,
+                            "parameter_mmin": 1.0,
+                            "parameter_modmode": 3,
+                            "parameter_shortname": "extra_gain",
+                            "parameter_type": 0
+                        }
+                    },
+                    "size": 1000.0,
+                    "varname": "slider"
                 }
             },
             {
@@ -712,8 +783,20 @@
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
-                    "parameter_enable": 0,
-                    "patching_rect": [ 201.17647898197174, 173.52941900491714, 50.0, 23.0 ]
+                    "parameter_enable": 1,
+                    "patching_rect": [ 201.17647898197174, 173.52941900491714, 50.0, 23.0 ],
+                    "saved_attribute_attributes": {
+                        "valueof": {
+                            "parameter_initial": [ 0.5 ],
+                            "parameter_initial_enable": 1,
+                            "parameter_invisible": 1,
+                            "parameter_longname": "number",
+                            "parameter_modmode": 0,
+                            "parameter_shortname": "number",
+                            "parameter_type": 3
+                        }
+                    },
+                    "varname": "number"
                 }
             },
             {
@@ -756,20 +839,20 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 41.0, 538.0, 257.0, 37.0 ],
-                    "text": "sdt.modal modal-object_a 1 1 @freqs 2200. @decays 0.05 @pickup0 200. @activeModes 1"
+                    "patching_rect": [ 41.0, 538.0, 262.0, 37.0 ],
+                    "text": "sdt.modal modal-object_1 1 1 @freqs 2200. @decays 0.05 @pickup0 200. @activeModes 1"
                 }
             },
             {
                 "box": {
                     "id": "obj-9",
-                    "linecount": 3,
+                    "linecount": 2,
                     "maxclass": "newobj",
                     "numinlets": 6,
                     "numoutlets": 2,
                     "outlettype": [ "signal", "signal" ],
-                    "patching_rect": [ 41.0, 392.0, 360.0, 52.0 ],
-                    "text": "sdt.impact~ inertial-object_a modal-object_a 2 @stiffness 150000000. @dissipation 0.1 @shape 1.7 @contact0 0 @contact1 0"
+                    "patching_rect": [ 41.0, 392.0, 369.0, 37.0 ],
+                    "text": "sdt.impact~ inertial-object_1 modal-object_1 2 @stiffness 150000000. @dissipation 0.1 @shape 1.7 @contact0 0 @contact1 0"
                 }
             },
             {
@@ -792,8 +875,8 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 40.0, 335.0, 405.0, 28.0 ],
-                    "text": "sdt.inertial inertial-object_a @mass 0.3 @fragmentSize 1."
+                    "patching_rect": [ 40.0, 335.0, 406.0, 28.0 ],
+                    "text": "sdt.inertial inertial-object_1 @mass 0.3 @fragmentSize 1."
                 }
             },
             {
@@ -832,6 +915,20 @@
                 "patchline": {
                     "destination": [ "obj-35", 0 ],
                     "source": [ "obj-18", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-4", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-19", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-19", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-22", 0 ]
                 }
             },
             {
@@ -893,6 +990,12 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-12", 0 ],
+                    "source": [ "obj-4", 1 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-18", 0 ],
                     "source": [ "obj-40", 0 ]
                 }
@@ -913,12 +1016,14 @@
             {
                 "patchline": {
                     "destination": [ "obj-16", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-44", 0 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-44", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-45", 0 ]
                 }
             },
@@ -950,7 +1055,17 @@
             }
         ],
         "parameters": {
+            "obj-18": [ "number", "number", 0 ],
+            "obj-23": [ "extra_gain", "extra_gain", 0 ],
             "obj-28": [ "live.gain~", "live.gain~", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0,

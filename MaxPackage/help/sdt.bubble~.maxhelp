@@ -9,11 +9,88 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 396.0, 499.0, 1123.0, 803.0 ],
+        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "fontface": 1,
+                    "id": "obj-4",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 631.0, 123.0, 192.0, 22.0 ],
+                    "style": "SDT-comments",
+                    "text": "Choose a preset"
+                }
+            },
+            {
+                "box": {
+                    "annotation": "",
+                    "autopopulate": 1,
+                    "bgcolor": [ 0.7568627450980392, 0.8901960784313725, 0.7725490196078432, 1.0 ],
+                    "fontface": 0,
+                    "fontname": "Lato",
+                    "fontsize": 12.0,
+                    "id": "obj-17",
+                    "items": [ "preset1.json", ",", "preset2", "small", "bubble.json", ",", "preset3", "big", "bubble.json", ",", "preset4", "on", "the", "water", "surface.json", ",", "preset5", "on", "the", "water", "surface", "2.json", ",", "preset6.json" ],
+                    "maxclass": "chooser",
+                    "numinlets": 1,
+                    "numoutlets": 6,
+                    "outlettype": [ "", "", "", "", "", "" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 631.0, 147.0, 279.0, 199.35803997516632 ],
+                    "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/bubble/",
+                    "showdotfiles": 1,
+                    "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
+                }
+            },
+            {
+                "box": {
+                    "args": [ "bubble_1" ],
+                    "bgmode": 0,
+                    "border": 0,
+                    "clickthrough": 0,
+                    "enablehscroll": 0,
+                    "enablevscroll": 0,
+                    "id": "obj-21",
+                    "lockeddragscroll": 0,
+                    "lockedsize": 0,
+                    "maxclass": "bpatcher",
+                    "name": "sdt.saveLoadPreset.maxpat",
+                    "numinlets": 2,
+                    "numoutlets": 0,
+                    "offset": [ 0.0, 0.0 ],
+                    "patching_rect": [ 683.0, 359.0, 313.0, 156.0 ],
+                    "viewvisibility": 1
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-22",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "bang" ],
+                    "patching_rect": [ 631.0, 61.0, 56.0, 23.0 ],
+                    "text": "loadbang"
+                }
+            },
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-36",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 631.0, 91.0, 140.0, 23.0 ],
+                    "text": "prefix ./../presets/bubble"
+                }
+            },
             {
                 "box": {
                     "fontface": 0,
@@ -57,26 +134,6 @@
                     "outlettype": [ "" ],
                     "patching_rect": [ 202.5, 335.0, 50.0, 23.0 ],
                     "text": "radius 2"
-                }
-            },
-            {
-                "box": {
-                    "args": [ "bubble_1" ],
-                    "bgmode": 0,
-                    "border": 0,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-24",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "sdt.saveLoadPreset.maxpat",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "offset": [ 0.0, 0.0 ],
-                    "patching_rect": [ 340.0, 425.0, 330.0, 141.0 ],
-                    "viewvisibility": 1
                 }
             },
             {
@@ -476,7 +533,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 27.0, 135.0, 66.0, 66.0 ]
+                    "patching_rect": [ 27.0, 145.0, 66.0, 66.0 ]
                 }
             },
             {
@@ -536,7 +593,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "bang", "" ],
-                    "patching_rect": [ 35.0, 169.0, 47.0, 23.0 ],
+                    "patching_rect": [ 27.0, 114.5, 47.0, 23.0 ],
                     "text": "sel 115"
                 }
             },
@@ -548,7 +605,7 @@
                     "numinlets": 0,
                     "numoutlets": 4,
                     "outlettype": [ "int", "int", "int", "int" ],
-                    "patching_rect": [ 35.0, 139.0, 50.5, 23.0 ],
+                    "patching_rect": [ 27.0, 93.5, 50.5, 23.0 ],
                     "text": "key"
                 }
             }
@@ -565,6 +622,19 @@
                 "patchline": {
                     "destination": [ "obj-5", 0 ],
                     "source": [ "obj-16", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-21", 0 ],
+                    "source": [ "obj-17", 1 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-36", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-22", 0 ]
                 }
             },
             {
@@ -592,7 +662,15 @@
             {
                 "patchline": {
                     "destination": [ "obj-16", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-3", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-17", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-36", 0 ]
                 }
             },
             {
@@ -624,6 +702,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-3", 0 ],
+                    "hidden": 1,
                     "source": [ "obj-8", 0 ]
                 }
             },
@@ -636,6 +715,14 @@
         ],
         "parameters": {
             "obj-28": [ "live.gain~", "live.gain~", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0,
