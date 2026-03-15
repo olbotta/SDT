@@ -1,4 +1,4 @@
-#N canvas 713 0 1440 869 10;
+#N canvas -7 0 1440 869 10;
 #X floatatom 94 224 5 0 0 0 - - - 0;
 #X floatatom 12 225 5 0 0 0 - - - 0;
 #X floatatom 213 218 5 0 0 0 - - - 0;
@@ -49,15 +49,18 @@
 #X obj 164 684 vsl 15 50 0 1 0 0 empty intakeGain Vibrations\ noise 0 -9 0 10 #fcfcfc #000000 #000000 0 1;
 #X obj 295 685 vsl 15 50 0 1 0 0 empty intakeGain Exhaust\ noise 0 -9 0 10 #fcfcfc #000000 #000000 0 1;
 #X text 119 551 Outlets \; - (signal) intake noise \; - (signal) engine vibrations \; - (signal) exhaust noise;
-#X obj 690 541 cnv 17 600 280 empty empty empty 20 12 0 10 #feffc6 #404040 0;
-#X text 710 552 Arguments \; - object unique ID (optional) \; - buffer size of the internal comb filter \, in samples. (int \, optional) defaults to 44100 \; \; Engine block parameters \; - cycle: 0 = 4-stroke \, 1= 2-stroke \; - nCylinders: number of cylinders [1 \, 12] \; - cylinderSize: cylinder volume (cc) \; - compressionRatio: engine compression [5. \, 20 \, ] \; - sparkTime: fuel ignition time [0. \, 1.] \; - asymmetry: engine eccentricity [0. \, 1.] \; \; Exhaust system parameters \; - intakeSize: size of intake collectors (m) [0.005 \, 371.2] \; - extractorSize: size of exhaust collectors (m) [0.005 \, 371.2] \; - exhaustSize: size of main exhaust pipe (m) [0.004 \, 340] \; - expansion: 2-strole only [0 \, 1] \; - mufflerSize: size of muffler resonator (m) [0.006 \, 486.1] \; - mufflerFeedback: muffler efficency [0 \, 1] \; - outletSize: size of exhaust outlet (m) [0.004 \, 342] \; - backfire: backfire amount [0 \, 1] \;, f 90;
+#X obj 813 541 cnv 17 600 280 empty empty empty 20 12 0 10 #feffc6 #404040 0;
+#X text 833 552 Arguments \; - object unique ID (optional) \; - buffer size of the internal comb filter \, in samples. (int \, optional) defaults to 44100 \; \; Engine block parameters \; - cycle: 0 = 4-stroke \, 1= 2-stroke \; - nCylinders: number of cylinders [1 \, 12] \; - cylinderSize: cylinder volume (cc) \; - compressionRatio: engine compression [5. \, 20 \, ] \; - sparkTime: fuel ignition time [0. \, 1.] \; - asymmetry: engine eccentricity [0. \, 1.] \; \; Exhaust system parameters \; - intakeSize: size of intake collectors (m) [0.005 \, 371.2] \; - extractorSize: size of exhaust collectors (m) [0.005 \, 371.2] \; - exhaustSize: size of main exhaust pipe (m) [0.004 \, 340] \; - expansion: 2-strole only [0 \, 1] \; - mufflerSize: size of muffler resonator (m) [0.006 \, 486.1] \; - mufflerFeedback: muffler efficency [0 \, 1] \; - outletSize: size of exhaust outlet (m) [0.004 \, 342] \; - backfire: backfire amount [0 \, 1] \;, f 90;
 #X text 978 53 Parameters explaination \; From a mechanical viewpoint \, an internal combustion engine converts chemical energy into kinetic energy by means of a series of controlled explosions. From an acoustic point of view \, this process can be described by means of a set of resonating pipes \, excited by the explosions occurring in the combustion chambers. \; \; The tubes resonances are modeled through digital waveguides \, while the engine operation cycle is modeled by means of four distinct functions representing pistons movement \, intake valves operation \, exhaust valves operation and fuel ignition. The entire model is composed by an engine block simulation \, including intakes \, cylinders and extractors \, and by an exhaust system formed by a main exhaust pipe \, a set of resonators acting as a muffler and a terminal exhaust outlet. Intake outputs \, engine cycle functions and exhaust output are processed as three independent sound emissions \, that can be blended together to simulate different listening points inside and outside the vehicle \; \; Baldan \, S. \, Lachambre \, H. \, Delle Monache \, S. \, & Boussard \, P. (2015). Physically informed car engine sound synthesis for virtual and augmented environments. In 2015 IEEE 2nd VR Workshop on Sonic Interactions for Virtual Environments (SIVE) (pp. 1-6). IEEE., f 85;
-#X obj 423 572 SDTsaveLoadPreset;
-#X obj 422 698 cnv 17 130 100 empty empty See\ also 20 12 0 10 #bbbbbb #000000 0;
-#X obj 427 744 sdtOSC;
-#X text 469 743 <- learn more about saving presets, f 13;
-#X obj 427 723 dcmotor~;
+#X obj 451 612 SDTsaveLoadPreset;
+#X obj 450 738 cnv 17 130 100 empty empty See\ also 20 12 0 10 #bbbbbb #000000 0;
+#X obj 455 784 sdtOSC;
+#X text 497 783 <- learn more about saving presets, f 13;
+#X obj 455 763 dcmotor~;
 #X obj 12 548 motor~ motor_1;
+#X obj 757 550 loadbang;
+#X symbolatom 757 570 10 0 0 0 - - - 0;
+#X obj 577 557 menu;
 #X connect 0 0 58 1;
 #X connect 1 0 58 0;
 #X connect 2 0 20 0;
@@ -107,3 +110,5 @@
 #X connect 58 0 35 0;
 #X connect 58 1 36 0;
 #X connect 58 2 37 0;
+#X connect 59 0 60 0;
+#X connect 60 0 53 1;
