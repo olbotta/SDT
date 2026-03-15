@@ -9,11 +9,23 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
+        "rect": [ 134.0, 82.0, 671.0, 790.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-9",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 797.0, 111.0, 29.5, 23.0 ],
+                    "text": "0"
+                }
+            },
             {
                 "box": {
                     "fontface": 1,
@@ -28,7 +40,7 @@
             },
             {
                 "box": {
-                    "addpoints_with_curve": [ 0.0, 0.0, 0, 0.0, 127.65957446808511, 0.0, 0, 0.0, 276.59574468085106, 0.826666666666667, 0, -0.2, 420.21276595744683, 0.346666666666667, 0, -0.0, 515.9574468085107, 0.906666666666667, 0, 0.1, 1000.0, 0.0, 0, -0.1 ],
+                    "addpoints_with_curve": [ 0.0, 0.0, 0, 0.0, 69.14893617021276, 0.0, 0, 0.0, 260.63829787234044, 0.613333333333333, 0, -0.2, 342.1985976239468, 0.9777777004241943, 0, 0.0, 1000.0, 0.0, 0, -0.05 ],
                     "classic_curve": 1,
                     "id": "obj-31",
                     "linecolor": [ 0.8470588235294118, 0.5568627450980392, 0.2627450980392157, 1.0 ],
@@ -718,7 +730,6 @@
                 "box": {
                     "annotation": "",
                     "autopopulate": 1,
-                    "bgcolor": [ 0.7568627450980392, 0.8901960784313725, 0.7725490196078432, 1.0 ],
                     "fontface": 0,
                     "fontname": "Lato",
                     "fontsize": 12.0,
@@ -731,8 +742,7 @@
                     "parameter_enable": 0,
                     "patching_rect": [ 392.0, 147.0, 279.0, 199.35803997516632 ],
                     "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/motor/",
-                    "showdotfiles": 1,
-                    "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
+                    "showdotfiles": 1
                 }
             },
             {
@@ -1973,9 +1983,26 @@
                     "patching_rect": [ 126.666663646698, 279.9999933242798, 40.0, 23.0 ],
                     "text": "line"
                 }
+            },
+            {
+                "box": {
+                    "id": "obj-10",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 145.0, 255.0, 67.0, 23.0 ],
+                    "text": "loadmess 1"
+                }
             }
         ],
         "lines": [
+            {
+                "patchline": {
+                    "destination": [ "obj-28", 0 ],
+                    "source": [ "obj-10", 0 ]
+                }
+            },
             {
                 "patchline": {
                     "destination": [ "obj-108", 0 ],
@@ -2123,6 +2150,15 @@
                 "patchline": {
                     "destination": [ "obj-36", 0 ],
                     "hidden": 1,
+                    "order": 1,
+                    "source": [ "obj-37", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-9", 0 ],
+                    "hidden": 1,
+                    "order": 0,
                     "source": [ "obj-37", 0 ]
                 }
             },
@@ -2236,6 +2272,13 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-33", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-9", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-91", 0 ],
                     "source": [ "obj-90", 0 ]
                 }
@@ -2306,6 +2349,14 @@
         ],
         "parameters": {
             "obj-15": [ "live.gain~[1]", "live.gain~", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0,

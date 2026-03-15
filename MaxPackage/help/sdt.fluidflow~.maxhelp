@@ -9,11 +9,23 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
+        "rect": [ 134.0, 134.0, 671.0, 803.0 ],
         "default_fontname": "Lato",
         "gridsize": [ 5.0, 5.0 ],
         "style": "SDTpackage",
         "boxes": [
+            {
+                "box": {
+                    "hidden": 1,
+                    "id": "obj-9",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 826.0, 246.66665840148926, 29.5, 23.0 ],
+                    "text": "0"
+                }
+            },
             {
                 "box": {
                     "fontface": 1,
@@ -30,21 +42,19 @@
                 "box": {
                     "annotation": "",
                     "autopopulate": 1,
-                    "bgcolor": [ 0.7568627450980392, 0.8901960784313725, 0.7725490196078432, 1.0 ],
                     "fontface": 0,
                     "fontname": "Lato",
                     "fontsize": 12.0,
                     "id": "obj-17",
-                    "items": [ "preset1", "city", "car.json", ",", "preset2", "sport", "car.json", ",", "preset3", "formula", "one.json", ",", "preset4", "motorbike.json", ",", "preset5", "motorbike", "2.json", ",", "preset6", "vespa", "50.json", ",", "preset7", "vespa", 50, "2.json", ",", "preset8", "truck.json" ],
+                    "items": [ "preset1.json", ",", "preset10.json", ",", "preset11.json", ",", "preset12", "roughly", "rain.json", ",", "preset13.json", ",", "preset2", "bubbles", "of", "various", "size.json", ",", "preset3", "distribution", "of", "radii", "across", "the", "range.json", ",", "preset4", "varying", "bubbles", "elevation.json", ",", "preset5", "distribution", "of", "elevation", "across", "the", "range.json", ",", "preset6", "more", "blooping.json", ",", "preset7", "on", "the", "water", "surface.json", ",", "preset8.json", ",", "preset9", "bubbles", "in", "the", "deep", "sea.json" ],
                     "maxclass": "chooser",
                     "numinlets": 1,
                     "numoutlets": 6,
                     "outlettype": [ "", "", "", "", "", "" ],
                     "parameter_enable": 0,
                     "patching_rect": [ 670.0, 303.4876317381859, 279.0, 199.35803997516632 ],
-                    "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/motor/",
-                    "showdotfiles": 1,
-                    "stripecolor": [ 0.8627450980392157, 0.9803921568627451, 0.8745098039215686, 1.0 ]
+                    "prefix": "C:/Users/olbotta/Documents/Projects/SDT/MaxPackage/presets/fluidflow/",
+                    "showdotfiles": 1
                 }
             },
             {
@@ -770,6 +780,15 @@
                 "patchline": {
                     "destination": [ "obj-36", 0 ],
                     "hidden": 1,
+                    "order": 1,
+                    "source": [ "obj-22", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-9", 0 ],
+                    "hidden": 1,
+                    "order": 0,
                     "source": [ "obj-22", 0 ]
                 }
             },
@@ -846,6 +865,13 @@
                 "patchline": {
                     "destination": [ "obj-5", 0 ],
                     "source": [ "obj-7", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-17", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-9", 0 ]
                 }
             }
         ],
