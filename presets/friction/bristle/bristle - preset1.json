@@ -1,0 +1,21 @@
+{
+  "interactor": {
+    "friction": [
+      {
+        "contact0": 0,
+        "contact1": 1,
+        "force": 0.09,
+        "stribeck": 0.12,
+        "kStatic": 0.71,
+        "kDynamic": 0.1,
+        "breakAway": 0.1,
+        "stiffness": 2400.0,
+        "dissipation": 70.0,
+        "viscosity": 8.0,
+        "noisiness": 0.0,
+        "resonator0": "inertial-object_c",
+        "resonator1": "modal-object_c"
+      }
+    ]
+  }
+}

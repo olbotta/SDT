@@ -1,0 +1,70 @@
+{
+  "resonator": {
+    "inertial-object_c": {
+      "freqs": [
+        0.0
+      ],
+      "decays": [
+        0.0
+      ],
+      "weights": [
+        0.1
+      ],
+      "gains": [
+        [
+          1.0
+        ]
+      ],
+      "nModes": 1,
+      "nPickups": 1,
+      "activeModes": 1,
+      "fragmentSize": 1.0
+    },
+    "modal-object_c": {
+      "freqs": [
+        380.0,
+        540.0
+      ],
+      "decays": [
+        0.02,
+        0.015
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "gains": [
+        [
+          230.0,
+          200.0
+        ],
+        [
+          130.0,
+          150.0
+        ]
+      ],
+      "nModes": 2,
+      "nPickups": 2,
+      "activeModes": 2,
+      "fragmentSize": 1.0
+    }
+  },
+  "interactor": {
+    "friction": [
+      {
+        "contact0": 0,
+        "contact1": 1,
+        "force": 0.2,
+        "stribeck": 0.12,
+        "kStatic": 0.71,
+        "kDynamic": 0.1,
+        "breakAway": 0.1,
+        "dissipation": 70.0,
+        "viscosity": 8.0,
+        "noisiness": 0.0,
+        "resonator0": "inertial-object_c",
+        "resonator1": "modal-object_c"
+      }
+    ]
+  }
+}

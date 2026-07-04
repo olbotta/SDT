@@ -1,0 +1,15 @@
+{
+
+  "interactor": {
+    "friction": [
+      {
+        "stribeck": 0.12,
+        "kStatic": 0.81,
+        "kDynamic": 0.1,
+        "breakAway": 0.1,
+        "resonator0": "inertial-object_c",
+        "resonator1": "modal-object_c"
+      }
+    ]
+  }
+}

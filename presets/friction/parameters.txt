@@ -1,0 +1,15 @@
+# force
+"force": 0.2,
+
+# bristle
+"dissipation": 70.0,
+"viscosity": 8.0,
+"noisiness": 0.0,
+"stiffness": 0.0,
+
+
+# coefficients
+"kStatic": 0.71,
+"kDynamic": 0.1,
+"breakAway": 0.1,
+"stribeck": 0.12,

@@ -1,0 +1,10 @@
+{
+  "windcavity": {
+    "windcavity_1": {
+      "maxDelay": 48000,
+      "length": 0.23,
+      "diameter": 0.055,
+      "windSpeed": 0.0
+    }
+  }
+}

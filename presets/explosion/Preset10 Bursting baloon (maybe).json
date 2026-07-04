@@ -1,0 +1,14 @@
+{
+  "explosion": {
+    "explosion_1": {
+      "maxScatter": 48000,
+      "maxDelay": 4800000,
+      "blastTime": 0.022,
+      "scatterTime": 0.1,
+      "dispersion": 0.05,
+      "distance": 1.0,
+      "waveSpeed": 600.0,
+      "windSpeed": 340.0
+    }
+  }
+}

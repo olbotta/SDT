@@ -1,0 +1,18 @@
+{
+  "dcmotor": {
+    "dcmotor_1": {
+      "maxSize": 44100,
+      "coils": 10,
+      "rpm": 0.0,
+      "load": 0.4,
+      "size": 0.05,
+      "reson": 0.41,
+      "gearRatio": 2.3,
+      "harshness": 0.1,
+      "rotorGain": 0.7,
+      "gearGain": 0.6,
+      "brushGain": 0.1,
+      "airGain": 0.1
+    }
+  }
+}

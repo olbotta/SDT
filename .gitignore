@@ -31,3 +31,4 @@ oscdoc
 
 # Other files
 *.json
+!/presets/**/*.json

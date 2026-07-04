@@ -1,0 +1,14 @@
+{
+  "interactor": {
+    "friction": [
+      {
+        "stiffness": 689.0,
+        "dissipation": 70.0,
+        "viscosity": 8.0,
+        "noisiness": 0.0,
+        "resonator0": "inertial-object_c",
+        "resonator1": "modal-object_c"
+      }
+    ]
+  }
+}
