@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 76.0, 1022.0, 803.0 ],
+        "rect": [ 134.0, 593.0, 1022.0, 803.0 ],
         "boxes": [
             {
                 "box": {
@@ -37,17 +37,6 @@
             },
             {
                 "box": {
-                    "id": "obj-10",
-                    "maxclass": "message",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 393.58287620544434, 43.315506756305695, 41.0, 22.0 ],
-                    "text": "set $1"
-                }
-            },
-            {
-                "box": {
                     "comment": "Preset file to load",
                     "id": "obj-3",
                     "index": 0,
@@ -67,7 +56,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 393.58287620544434, 9.090908825397491, 30.0, 30.0 ]
+                    "patching_rect": [ 390.0, 9.0, 30.0, 30.0 ]
                 }
             },
             {
@@ -78,7 +67,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 13.368983566761017, 111.28342008590698, 24.0, 24.0 ]
+                    "patching_rect": [ 13.0, 56.877004504203796, 24.0, 24.0 ]
                 }
             },
             {
@@ -99,7 +88,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 13.368983566761017, 165.7753962278366, 87.0, 22.0 ],
+                    "patching_rect": [ 13.0, 210.0, 87.0, 22.0 ],
                     "text": "sdt.savepreset"
                 }
             },
@@ -110,7 +99,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 37.96791332960129, 111.28342008590698, 128.34224224090576, 34.0 ],
+                    "patching_rect": [ 37.56951430439949, 57.272726476192474, 128.34224224090576, 34.0 ],
                     "text": "<- save SDT object(s) parameters to file"
                 }
             },
@@ -120,7 +109,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 13.368983566761017, 58.877004504203796, 152.94117200374603, 20.0 ],
+                    "patching_rect": [ 12.97058454155922, 100.0, 152.94117200374603, 20.0 ],
                     "text": "IDs of the object(s) to save"
                 }
             },
@@ -131,8 +120,8 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 13.368983566761017, 80.26737821102142, 29.5, 22.0 ],
-                    "text": "#1"
+                    "patching_rect": [ 13.0, 124.0, 153.31015557050705, 22.0 ],
+                    "text": "a b c"
                 }
             },
             {
@@ -198,7 +187,7 @@
                     "mode": 0,
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 4.278074741363525, 26.791443943977356, 170.32619160413742, 126.203204870224 ],
+                    "patching_rect": [ 4.0, 27.0, 170.0, 154.0 ],
                     "proportion": 0.5,
                     "rounded": 0
                 }
@@ -226,7 +215,7 @@
                     "mode": 0,
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 0.0, -0.5347593426704407, 327.2727177143097, 156.68448740243912 ],
+                    "patching_rect": [ 0.0, -1.0, 325.0, 187.0 ],
                     "proportion": 0.5,
                     "rounded": 0
                 }
@@ -237,12 +226,6 @@
                 "patchline": {
                     "destination": [ "obj-7", 0 ],
                     "source": [ "obj-1", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-7", 0 ],
-                    "source": [ "obj-10", 0 ]
                 }
             },
             {
@@ -259,7 +242,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-10", 0 ],
+                    "destination": [ "obj-7", 1 ],
                     "source": [ "obj-2", 0 ]
                 }
             },

@@ -9,8 +9,41 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 76.0, 1012.0, 803.0 ],
+        "rect": [ 590.0, 248.0, 1012.0, 803.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-2",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 160.0, 517.0, 124.0, 22.0 ],
+                    "text": "prepend /project/save"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-5",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 225.92591851949692, 385.9259132742882, 72.0, 22.0 ],
+                    "text": "prepend set"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-1",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 160.0, 482.2222064137459, 49.0, 22.0 ],
+                    "text": "append"
+                }
+            },
             {
                 "box": {
                     "id": "obj-47",
@@ -37,23 +70,12 @@
                 "box": {
                     "comment": "IDs of the SDT objects to save",
                     "id": "obj-10",
-                    "index": 0,
+                    "index": 1,
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 226.0, 52.0, 30.0, 30.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-7",
-                    "maxclass": "newobj",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 160.0, 476.0, 85.0, 22.0 ],
-                    "text": "pack sym sym"
                 }
             },
             {
@@ -146,22 +168,11 @@
             },
             {
                 "box": {
-                    "id": "obj-49",
-                    "maxclass": "message",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "outlettype": [ "" ],
-                    "patching_rect": [ 160.0, 519.0, 110.0, 22.0 ],
-                    "text": "/project/save $1 $2"
-                }
-            },
-            {
-                "box": {
                     "id": "obj-51",
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 160.0, 560.0, 54.0, 22.0 ],
+                    "patching_rect": [ 160.0, 554.0, 54.0, 22.0 ],
                     "text": "sdt.OSC"
                 }
             },
@@ -180,16 +191,22 @@
         "lines": [
             {
                 "patchline": {
-                    "destination": [ "obj-52", 0 ],
-                    "midpoints": [ 235.5, 89.88888728618622, 55.42592442035675, 89.88888728618622 ],
-                    "order": 1,
+                    "destination": [ "obj-2", 0 ],
+                    "source": [ "obj-1", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-5", 0 ],
+                    "order": 0,
                     "source": [ "obj-10", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-7", 1 ],
-                    "order": 0,
+                    "destination": [ "obj-52", 0 ],
+                    "midpoints": [ 235.5, 89.88888728618622, 55.42592442035675, 89.88888728618622 ],
+                    "order": 1,
                     "source": [ "obj-10", 0 ]
                 }
             },
@@ -202,15 +219,20 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-57", 0 ],
-                    "source": [ "obj-24", 0 ]
+                    "destination": [ "obj-51", 0 ],
+                    "source": [ "obj-2", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-7", 0 ],
-                    "midpoints": [ 113.72221952676773, 400.5, 169.5, 400.5 ],
+                    "destination": [ "obj-1", 0 ],
                     "source": [ "obj-24", 1 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-57", 0 ],
+                    "source": [ "obj-24", 0 ]
                 }
             },
             {
@@ -241,16 +263,14 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-7", 0 ],
-                    "midpoints": [ 44.72221952676773, 465.0, 169.5, 465.0 ],
+                    "destination": [ "obj-1", 0 ],
                     "source": [ "obj-47", 0 ]
                 }
             },
             {
                 "patchline": {
-                    "destination": [ "obj-51", 0 ],
-                    "midpoints": [ 169.5, 544.0, 169.5, 544.0 ],
-                    "source": [ "obj-49", 0 ]
+                    "destination": [ "obj-1", 0 ],
+                    "source": [ "obj-5", 0 ]
                 }
             },
             {
@@ -290,19 +310,11 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-49", 0 ],
-                    "midpoints": [ 169.5, 499.0, 169.5, 499.0 ],
-                    "source": [ "obj-7", 0 ]
-                }
-            },
-            {
-                "patchline": {
                     "destination": [ "obj-35", 0 ],
                     "midpoints": [ 162.5, 168.0, 162.5, 168.0 ],
                     "source": [ "obj-8", 0 ]
                 }
             }
-        ],
-        "autosave": 0
+        ]
     }
 }
