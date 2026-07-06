@@ -1,0 +1,73 @@
+{
+  "resonator": {
+    "inertial-object_e": {
+      "freqs": [
+        0.0
+      ],
+      "decays": [
+        0.0
+      ],
+      "weights": [
+        0.04
+      ],
+      "gains": [
+        [
+          1.0
+        ]
+      ],
+      "nModes": 1,
+      "nPickups": 1,
+      "activeModes": 1,
+      "fragmentSize": 1.0
+    },
+    "modal-object_e": {
+      "freqs": [
+        900.0,
+        1950.0,
+        2500.0
+      ],
+      "decays": [
+        0.002,
+        0.002,
+        0.002
+      ],
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gains": [
+        [
+          350.0,
+          450.0,
+          450.0
+        ]
+      ],
+      "nModes": 3,
+      "nPickups": 1,
+      "activeModes": 3,
+      "fragmentSize": 1.0
+    }
+  },
+  "rolling": {
+    "roller": {
+      "grain": 0.001,
+      "depth": 140.0,
+      "mass": 0.04,
+      "velocity": 1.0
+    }
+  },
+  "interactor": {
+    "impact": [
+      {
+        "contact0": 0,
+        "contact1": 0,
+        "stiffness": 2e+08,
+        "dissipation": 0.1,
+        "shape": 1.5,
+        "resonator0": "inertial-object_e",
+        "resonator1": "modal-object_e"
+      }
+    ]
+  }
+}
