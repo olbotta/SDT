@@ -1,0 +1,74 @@
+{
+  "resonator": {
+    "modal-object_f2": {
+      "freqs": [
+        350.0,
+        3500.0
+      ],
+      "decays": [
+        0.004,
+        0.0015
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "gains": [
+        [
+          210.0,
+          210.0
+        ]
+      ],
+      "nModes": 2,
+      "nPickups": 1,
+      "activeModes": 2,
+      "fragmentSize": 1.0
+    },
+    "inertial-object_f2": {
+      "freqs": [
+        0.0
+      ],
+      "decays": [
+        0.0
+      ],
+      "weights": [
+        0.01
+      ],
+      "gains": [
+        [
+          1.0
+        ]
+      ],
+      "nModes": 1,
+      "nPickups": 1,
+      "activeModes": 1,
+      "fragmentSize": 1.0
+    }
+  },
+  "scraping": {
+    "scraping2": {
+      "grain": 0.0013,
+      "force": 3.74,
+      "velocity": 0.965517
+    }
+  },
+  "interactor": {
+    "friction": [
+      {
+        "contact0": 0,
+        "contact1": 0,
+        "force": 0.374,
+        "stribeck": 0.03,
+        "kStatic": 0.75,
+        "kDynamic": 0.03,
+        "breakAway": 0.3,
+        "stiffness": 1000.0,
+        "dissipation": 39.0,
+        "viscosity": 12.5,
+        "noisiness": 0.0,
+        "resonator0": "inertial-object_f2",
+        "resonator1": "modal-object_f2"
+      }
+    ]
+  }
+}

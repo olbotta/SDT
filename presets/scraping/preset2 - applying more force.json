@@ -1,0 +1,48 @@
+{
+  "resonator": {
+    "modal-object_f": {
+      "freqs": [
+        350.0,
+        3500.0
+      ],
+      "decays": [
+        0.004,
+        0.002
+      ],
+      "weights": [
+        1.0,
+        1.0
+      ],
+      "gains": [
+        [
+          210.0,
+          210.0
+        ]
+      ],
+      "nModes": 2,
+      "nPickups": 1,
+      "activeModes": 2,
+      "fragmentSize": 1.0
+    }
+  },
+  "scraping": {
+    "scraping": {
+      "grain": 3e-05,
+      "force": 6.0,
+      "velocity": 0.127577
+    }
+  },
+  "interactor": {
+    "impact": [
+      {
+        "contact0": 0,
+        "contact1": 0,
+        "stiffness": 0.0,
+        "dissipation": 0.0,
+        "shape": 0.0,
+        "resonator0": "modal-object_f",
+        "resonator1": "inertial-object_f"
+      }
+    ]
+  }
+}
