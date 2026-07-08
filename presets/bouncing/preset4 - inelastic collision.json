@@ -1,0 +1,72 @@
+{
+  "bouncing": {
+    "bouncing": {
+      "restitution": 0.3,
+      "height": 0.2,
+      "irregularity": 0.1
+    }
+  },
+  "resonator": {
+    "inertial-object_g": {
+      "freqs": [
+        0.0
+      ],
+      "decays": [
+        0.0
+      ],
+      "weights": [
+        0.003
+      ],
+      "gains": [
+        [
+          1.0
+        ]
+      ],
+      "nModes": 1,
+      "nPickups": 1,
+      "activeModes": 1,
+      "fragmentSize": 1.0
+    },
+    "modal-object_g": {
+      "freqs": [
+        1150.0,
+        4550.0,
+        6000.0
+      ],
+      "decays": [
+        0.002,
+        0.003,
+        0.004
+      ],
+      "weights": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gains": [
+        [
+          330.0,
+          1000.0,
+          1200.0
+        ]
+      ],
+      "nModes": 3,
+      "nPickups": 1,
+      "activeModes": 3,
+      "fragmentSize": 1.0
+    }
+  },
+  "interactor": {
+    "impact": [
+      {
+        "contact0": 0,
+        "contact1": 0,
+        "stiffness": 1.5e+08,
+        "dissipation": 0.7,
+        "shape": 1.7,
+        "resonator0": "inertial-object_g",
+        "resonator1": "modal-object_g"
+      }
+    ]
+  }
+}
