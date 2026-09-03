@@ -1,0 +1,15 @@
+#N canvas 4 0 1440 869 12;
+#X obj 3 3 cnv 20 150 60 empty empty Load\ Preset 10 12 1 20 #c6ffc7 #b74aff 0;
+#X obj 16 157 sdtOSC;
+#X obj 16 80 openpanel;
+#X obj 16 29 bng 16 250 50 0 empty empty empty 0 -8 0 10 #e3c6ff #000000 #000000;
+#X text 36 26 <- load a preset from file, f 16;
+#X obj 200 17 inlet filename;
+#X msg 16 131 /project/load \$1;
+#X symbolatom 200 66 44 0 0 0 - - - 0;
+#X connect 2 0 6 0;
+#X connect 3 0 2 0;
+#X connect 5 0 7 0;
+#X connect 6 0 1 0;
+#X connect 7 0 6 0;
+#X coords 0 -1 1 1 155 67 2 0 0;
